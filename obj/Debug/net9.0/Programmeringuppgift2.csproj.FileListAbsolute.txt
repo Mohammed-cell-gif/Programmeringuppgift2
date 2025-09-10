@@ -1,0 +1,14 @@
+C:\GitHub\Programmeringuppgift2\bin\Debug\net9.0\Programmeringuppgift2.exe
+C:\GitHub\Programmeringuppgift2\bin\Debug\net9.0\Programmeringuppgift2.deps.json
+C:\GitHub\Programmeringuppgift2\bin\Debug\net9.0\Programmeringuppgift2.runtimeconfig.json
+C:\GitHub\Programmeringuppgift2\bin\Debug\net9.0\Programmeringuppgift2.dll
+C:\GitHub\Programmeringuppgift2\bin\Debug\net9.0\Programmeringuppgift2.pdb
+C:\GitHub\Programmeringuppgift2\obj\Debug\net9.0\Programmeringuppgift2.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitHub\Programmeringuppgift2\obj\Debug\net9.0\Programmeringuppgift2.AssemblyInfoInputs.cache
+C:\GitHub\Programmeringuppgift2\obj\Debug\net9.0\Programmeringuppgift2.AssemblyInfo.cs
+C:\GitHub\Programmeringuppgift2\obj\Debug\net9.0\Programmeringuppgift2.csproj.CoreCompileInputs.cache
+C:\GitHub\Programmeringuppgift2\obj\Debug\net9.0\Programmeringuppgift2.dll
+C:\GitHub\Programmeringuppgift2\obj\Debug\net9.0\refint\Programmeringuppgift2.dll
+C:\GitHub\Programmeringuppgift2\obj\Debug\net9.0\Programmeringuppgift2.pdb
+C:\GitHub\Programmeringuppgift2\obj\Debug\net9.0\Programmeringuppgift2.genruntimeconfig.cache
+C:\GitHub\Programmeringuppgift2\obj\Debug\net9.0\ref\Programmeringuppgift2.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Programmeringuppgift2/1.0.0": {
+        "runtime": {
+          "Programmeringuppgift2.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Programmeringuppgift2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
